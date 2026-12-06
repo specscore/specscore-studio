@@ -1,6 +1,6 @@
 # specscore-studio
 
-Landing page for [SpecScore Studio](https://specscore.studio) — the first-party authoring surface for the open [SpecScore](https://specscore.md) spec format.
+Landing page for [SpecsCore Studio](https://specscore.studio) — the first-party authoring surface for the open [SpecsCore](https://specscore.md) spec format.
 
 Astro static site, built by GitHub Actions and deployed to Cloudflare Workers.
 
@@ -9,7 +9,7 @@ Astro static site, built by GitHub Actions and deployed to Cloudflare Workers.
 
 We build with our own tooling:
 
-- **[SpecScore](https://specscore.md)** — specify requirements as `SpecScore.md` artifacts
+- **[SpecsCore](https://specscore.md)** — specify requirements as `SpecsCore.md` artifacts
 - **[SpecStudio](https://specscore.studio)** — author & manage specs across their lifecycle
 - **[inGitDB](https://ingitdb.com)** — store structured data in Git where applicable
 - **[DALgo](https://dalgo.io)** — data access layer for Go
@@ -17,9 +17,9 @@ We build with our own tooling:
 - **[DataTug](https://datatug.io)** — query & explore data
 <!-- /dev-approach -->
 
-## SpecScore in product development
+## SpecsCore in product development
 
-[DataTug](https://datatug.app) is a product development example of the SpecScore approach: structured requirements and acceptance criteria guide the work. This site describes Studio's authoring surface; it does not imply DataTug uses the Studio editor. [Explore the tools behind DataTug](https://datatug.app/en/under-the-hood/tools-we-built/#specify).
+[DataTug](https://datatug.app) is a product development example of the SpecsCore approach: structured requirements and acceptance criteria guide the work. This site describes Studio's authoring surface; it does not imply DataTug uses the Studio editor. [Explore the tools behind DataTug](https://datatug.app/en/under-the-hood/tools-we-built/#specify).
 
 ## Quick start
 
@@ -70,9 +70,9 @@ For a local build matching CI, use `pnpm install --frozen-lockfile && pnpm build
 ## What's on the page
 
 - **Hero** — headline, lede, install snippet for the Claude Code plugin (`/plugin install specstudio@specscore`)
-- **What it is** — short explanation of SpecScore (the standard) and SpecScore Studio (the authoring surface)
+- **What it is** — short explanation of SpecsCore (the standard) and SpecsCore Studio (the authoring surface)
 - **Built on an open standard** — open-format pitch, link to `specscore.md`
-- **Footer** — links to source repos, ecosystem repos, and the SpecScore GitHub org
+- **Footer** — links to source repos, ecosystem repos, and the SpecsCore GitHub org
 
 This is the v0 landing page. Future expansions (separate routes for `/install`, `/docs`, `/blog`, the actual web editor at `/app` or similar) follow the same Astro pattern.
 
