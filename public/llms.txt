@@ -5,4 +5,4 @@
 - [Home](https://specscore.studio/): Agent workflow and browser workspace.
 - [Tech stack](https://specscore.studio/about/tech-stack/): Marketing site, agent skills, format, CLI, and separate browser app.
 - [Browser workspace](https://specscore.studio/app/): Browse specifications in GitHub repositories.
-- [SpecsCore format](https://specscore.md/): Open specification format and documentation.
+- [SpecsCore format](https://specscore.org/): Open specification format and documentation.

@@ -1,6 +1,6 @@
 # specscore-studio
 
-Landing page for [SpecsCore Studio](https://specscore.studio) — the first-party authoring surface for the open [SpecsCore](https://specscore.md) spec format.
+Landing page for [SpecsCore Studio](https://specscore.studio) — the first-party authoring surface for the open [SpecsCore](https://specscore.org) spec format.
 
 Astro static site, built by GitHub Actions and deployed to Cloudflare Workers.
 
@@ -9,7 +9,7 @@ Astro static site, built by GitHub Actions and deployed to Cloudflare Workers.
 
 We build with our own tooling:
 
-- **[SpecsCore](https://specscore.md)** — specify requirements as `SpecsCore.md` artifacts
+- **[SpecsCore](https://specscore.org)** — specify requirements as `SpecsCore.md` artifacts
 - **[SpecStudio](https://specscore.studio)** — author & manage specs across their lifecycle
 - **[inGitDB](https://ingitdb.com)** — store structured data in Git where applicable
 - **[DALgo](https://dalgo.io)** — data access layer for Go
@@ -71,7 +71,7 @@ For a local build matching CI, use `pnpm install --frozen-lockfile && pnpm build
 
 - **Hero** — headline, lede, install snippet for the Claude Code plugin (`/plugin install specstudio@specscore`)
 - **What it is** — short explanation of SpecsCore (the standard) and SpecsCore Studio (the authoring surface)
-- **Built on an open standard** — open-format pitch, link to `specscore.md`
+- **Built on an open standard** — open-format pitch, link to `specscore.org`
 - **Footer** — links to source repos, ecosystem repos, and the SpecsCore GitHub org
 
 This is the v0 landing page. Future expansions (separate routes for `/install`, `/docs`, `/blog`, the actual web editor at `/app` or similar) follow the same Astro pattern.
@@ -81,7 +81,7 @@ This is the v0 landing page. Future expansions (separate routes for `/install`, 
 - [`specscore/specstudio-skills`](https://github.com/specscore/specstudio-skills) — the Claude Code plugin this page promotes
 - [`specscore/specscore-studio-app`](https://github.com/specscore/specscore-studio-app) — the `/app/` web client
 - [`specscore/ai-marketplace`](https://github.com/specscore/ai-marketplace) — the marketplace the install command references
-- [`specscore.md`](https://specscore.md) — the standard's home, with format spec and docs
+- [`specscore.org`](https://specscore.org) — the standard's home, with format spec and docs
 
 ## License
 
